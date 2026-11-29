@@ -1109,28 +1109,23 @@
  
             </div>
 
-             <!--
+            <!--
   ============================================================
-  DUST AI + MICROSOFT FRONTIER — images kept, matched to AWS / GDG
+  DUST AI + MICROSOFT FRONTIER — AWS / GDG image format
   ============================================================
-  Each image uses a fixed display height (height: 300px; object-fit:
-  cover) so both cards show the same-sized image as each other and
-  sit level with your AWS / GDG cards.
+  The Microsoft image has been rebuilt as a 2x2 collage at the same
+  landscape proportion as your AWS / GDG collages, so it displays the
+  same way. Images here use the natural format (width: 100%; height:
+  auto), the same as your AWS and GDG cards, so nothing is cropped.
 
   HOW TO ADD:
-  Replace your existing Dust AI card and Microsoft Frontier card in
-  the Talks & Events grid with the two blocks below. Keep
-  dust-ai.jpg and microsoft_frontier.jpg in your repo root.
+  1) Put the NEW microsoft_frontier.jpg in your repo root (replace the old one).
+  2) Replace your Dust AI and Microsoft cards with the blocks below.
 
-  FOR A PERFECT 4-WAY MATCH (optional):
-  In your AWS AI Summit and GDG London cards, change their <img>
-  style to the SAME one used below, i.e.
-      style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.25);"
-  Then all four images are identical in size.
-
-  NOTE: object-fit: cover crops the edges slightly to fill the box.
-  If you'd rather show the full collage with no cropping, change
-  "object-fit: cover" to "object-fit: contain" in both cards.
+  DUST AI: for its image to match this format too, dust-ai.jpg needs to
+  be the same landscape 2x2-style collage. Send me your Dust AI photos
+  and I'll build it to match. (The card below still works with whatever
+  dust-ai.jpg you currently have.)
   ============================================================
 -->
 
@@ -1149,7 +1144,7 @@
                         </p>
                         <div style="margin: 18px 0; display: flex; justify-content: center;">
                             <img src="./dust-ai.jpg" alt="Presenting at Dust AI"
-                                 style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
+                                 style="width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
                         </div>
                         <div class="project-tech" style="margin-bottom: 18px;">
                             <span class="tech-tag">Multi-Agent AI</span><span class="tech-tag">Agentic AI</span>
@@ -1177,7 +1172,7 @@
                         </p>
                         <div style="margin: 18px 0; display: flex; justify-content: center;">
                             <img src="./microsoft_frontier.jpg" alt="Highlights from the Microsoft Frontier Tour London"
-                                 style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
+                                 style="width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.25);">
                         </div>
                         <div class="project-tech" style="margin-bottom: 18px;">
                             <span class="tech-tag">Agentic AI</span><span class="tech-tag">AI Security</span>
